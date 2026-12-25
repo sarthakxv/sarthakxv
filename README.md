@@ -11,7 +11,7 @@ i’m also building [desert cut](https://github.com/sarthakxv/desert-cut-game), 
 
 #### open source
 
-- [contra for browser](https://github.com/sarthakxv/super-contra) is a brwser port of Contra videogame.
+- [contra for browser](https://github.com/sarthakxv/super-contra) is a browser port of Contra videogame.
 - [the black bay](https://github.com/sarthakxv/the-black-bay) is torrent indexer, with clean UI and streaming in-built for videos.
 - [pi-goal](https://github.com/sarthakxv/pi-goal) gives the Pi coding agent a goal it can keep working toward across turns.
 - [html-artifact-builder](https://github.com/sarthakxv/html-artifact-builder) is an agent skill for making self-contained HTML pages you can share as a single file.
