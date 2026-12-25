@@ -11,9 +11,9 @@ i’m also building [desert cut](https://github.com/sarthakxv/desert-cut-game), 
 
 #### open source
 
-- [contra for browser](https://github.com/sarthakxv/super-contra) is a browser port of Contra videogame.
-- [the black bay](https://github.com/sarthakxv/the-black-bay) is torrent indexer, with clean UI and streaming in-built for videos.
-- [pi-goal](https://github.com/sarthakxv/pi-goal) gives the Pi coding agent a goal it can keep working toward across turns.
-- [html-artifact-builder](https://github.com/sarthakxv/html-artifact-builder) is an agent skill for making self-contained HTML pages you can share as a single file.
+- [contra for browser](https://github.com/sarthakxv/super-contra) is a browser port of contra videogame.
+- [the black bay](https://github.com/sarthakxv/the-black-bay) is torrent indexer, with clean ui and streaming in-built for videos.
+- [pi-goal](https://github.com/sarthakxv/pi-goal) gives the [pi coding agent](https://pi.dev/) a plugin which can keep working toward across turns.
+- [html-artifact-builder](https://github.com/sarthakxv/html-artifact-builder) is an agent skill for making self-contained html pages you can share as a single file.
 
-more projects and writing at [sarthakxv.com](https://sarthakxv.com). fastest way to reach me is a dm on [x @0xSarthak](https://x.com/0xSarthak) or [telegram](https://t.me/sarthakxv).
+more at [sarthakxv.com](https://sarthakxv.com). fastest way to reach me is a dm on [x.com/0xSarthak](https://x.com/0xSarthak) or [telegram](https://t.me/sarthakxv).
