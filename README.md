@@ -1,11 +1,19 @@
 ### you can just do things!
 
-[![Twitter: sarthak](https://img.shields.io/twitter/follow/0xSarthak?style=social)](https://twitter.com/0xSarthak)
-[![GitHub Sarthak](https://img.shields.io/github/followers/sarthakxv?label=follow&style=social)](https://github.com/sarthakxv)
-![Github Views](https://komarev.com/ghpvc/?username=sarthakxv&style=flat-square&color=3E5FF8)
+i’m sarthak. i build across the stack, mostly in defi and ai. right now i’m building [calls.money](https://calls.money) and [gigaprowl](https://gigaprowl.com).
 
----
+i’m also building [desert cut](https://github.com/sarthakxv/desert-cut-game), a browser motorcycle game with desert races and an endless highway ride.
 
-visit [sarthakxv.com](https://sarthakxv.com) to learn about my latest ventures and read come cool stuff.
+#### lately
 
-fastest way to reach me? shoot a dm on [x](https://twitter.com/0xSarthak) or [telegram](https://t.me/sarthakxv). happy to help or connect.
+- **2026** · co-hosted [Vyne House](https://vynehouse.xyz), a three-week builder residency in Goa with Edge City, and worked on tokenized gold as a founding engineer at [Gold.fi](https://gold.fi).
+- **2025** · co-founded and led engineering at [Eido Labs](https://github.com/Eido-Labs). wrote [the perpification of everything](https://sarthakverma.vercel.app/writing/perpification-of-everything) about where prediction markets and perpetual futures overlap.
+
+#### open source
+
+- [contra for browser](https://github.com/sarthakxv/super-contra) is a brwser port of Contra videogame.
+- [the black bay](https://github.com/sarthakxv/the-black-bay) is torrent indexer, with clean UI and streaming in-built for videos.
+- [pi-goal](https://github.com/sarthakxv/pi-goal) gives the Pi coding agent a goal it can keep working toward across turns.
+- [html-artifact-builder](https://github.com/sarthakxv/html-artifact-builder) is an agent skill for making self-contained HTML pages you can share as a single file.
+
+more projects and writing at [sarthakxv.com](https://sarthakxv.com). fastest way to reach me is a dm on [x @0xSarthak](https://x.com/0xSarthak) or [telegram](https://t.me/sarthakxv).
